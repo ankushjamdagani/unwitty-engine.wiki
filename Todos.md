@@ -1,2 +1,3 @@
+- Directory like UI for projects list
 - Release drafter and lerna json config handle
 - Benchmark build/watch time/size
