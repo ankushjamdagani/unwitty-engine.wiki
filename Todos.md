@@ -5,3 +5,4 @@
 - Manage datastore 
 - PWA using [next/next-pwa](https://github.com/vercel/next.js/tree/canary/examples/progressive-web-app)
 - workers using - [Workbox](https://developers.google.com/web/tools/workbox/)
+- https://rauchg.com/2014/7-principles-of-rich-web-applications
