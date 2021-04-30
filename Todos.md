@@ -1,3 +1,7 @@
 - Directory like UI for projects list
 - Release drafter and lerna json config handle
 - Benchmark build/watch time/size
+- DataStore - remove engine_state
+- Manage datastore 
+- PWA using [next/next-pwa](https://github.com/vercel/next.js/tree/canary/examples/progressive-web-app)
+- workers using - [Workbox](https://developers.google.com/web/tools/workbox/)
