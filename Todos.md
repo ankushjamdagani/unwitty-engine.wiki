@@ -1,4 +1,6 @@
 # Functional
+- Add backend server for save/load projects
+- Set data format for projects
 
 # Design
 - minimal like iPad apps
