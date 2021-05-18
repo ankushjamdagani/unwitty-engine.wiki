@@ -1,6 +1,7 @@
 # Functional
-- Add backend server for save/load projects
-- Set data format for projects
+- Set data format for projects -> engine + editor
+- Color Picker
+- Editor Panels - fixed, floating, movable-fixed
 
 # Design
 - minimal like iPad apps
