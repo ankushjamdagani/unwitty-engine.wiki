@@ -15,3 +15,4 @@
 # Rest
 - https://rauchg.com/2014/7-principles-of-rich-web-applications
 - PWA using [next/next-pwa](https://github.com/vercel/next.js/tree/canary/examples/progressive-web-app)
+- codepen for interactive animations | games | website
